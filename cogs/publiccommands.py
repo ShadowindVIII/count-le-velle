@@ -26,6 +26,7 @@ class PublicCommands(commands.Cog):
     self.bot = bot
     self.recent = mongo.database.recent
     self.users = mongo.database.users
+    self.vc = mongo.database.vc
     self.config = mongo.database.config
     self.update_database()
     
